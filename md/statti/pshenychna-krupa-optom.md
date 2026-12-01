@@ -61,7 +61,7 @@
   * строк придатності на момент поставки (наприклад, не менше 80 % від загального);
   * базис поставки та умови оплати.
 
-Ціни і фасування за видами — на сторінках [«Полтавська» №3 і №4 оптом](https://olitsar.com/statti/krupa-poltavska-optom) та [«Артек» оптом](https://olitsar.com/statti/krupa-artek-optom); для постачальників бюджетних установ — [крупа для тендерів Prozorro](https://olitsar.com/statti/krupa-dlia-tenderiv-prozorro). Ціна за мішок 25 і 50 кг — у статті [«Крупа в мішках оптом»](https://olitsar.com/statti/krupa-v-mishkakh-optom); також продаємо [борошно і висівки пшеничні](https://olitsar.com/statti/borosno-ta-vysivky-optom).
+Ціни і фасування за видами — на сторінках [«Полтавська» №3 і №4 оптом](https://olitsar.com/statti/krupa-poltavska-optom) та [«Артек» оптом](https://olitsar.com/statti/krupa-artek-optom); для постачальників бюджетних установ — [крупа для тендерів Prozorro](https://olitsar.com/statti/krupa-dlia-tenderiv-prozorro); для ресторанів, їдалень і кейтерингу — [крупа для HoReCa](https://olitsar.com/statti/krupa-dlia-horeca-optom). Ціна за мішок 25 і 50 кг — у статті [«Крупа в мішках оптом»](https://olitsar.com/statti/krupa-v-mishkakh-optom); також продаємо [борошно і висівки пшеничні](https://olitsar.com/statti/borosno-ta-vysivky-optom).
 
 ## Чек-лист перед першим замовленням
 
