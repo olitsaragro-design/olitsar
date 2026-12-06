@@ -106,7 +106,8 @@
 
 [Telegram](https://t.me/+380997457326) [Viber](viber://chat?number=%2B380997457326) [WhatsApp](https://wa.me/380997457326)
 
-Працюємо з ПДВ (Ф1) і без ПДВ (Ф3). Перевірити компанію: [Opendatabot](https://opendatabot.ua/c/46097237), [YouControl](https://youcontrol.com.ua/catalog/company_details/46097237/).
+Працюємо з ПДВ (Ф1) і без ПДВ (Ф3). Перевірити компанію: [Opendatabot](https://opendatabot.ua/c/46097237), [YouControl](https://youcontrol.com.ua/catalog/company_details/46097237/).  
+Договір може оформлюватися з партнерською компанією ТОВ «ЛЕНДЛОРД ТРЕЙД» (ЄДРПОУ 42942751) — ціна й умови ті самі. [Детальніше](https://olitsar.com/lendlord-treid).
 
 ---
 ТОВ «ОЛІТСАР АГРО ГРУП», ЄДРПОУ 46097237 · 19723, Черкаська обл., Золотоніський р-н, с. Піщане, вул. Міхновського Юрія, 35а · +38 (099) 745-73-26 · olitsaragro@gmail.com
