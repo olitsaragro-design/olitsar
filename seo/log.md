@@ -115,5 +115,5 @@
 - robots.txt: явний дозвіл Googlebot, Google-Extended, bingbot, OAI-SearchBot, ChatGPT-User, GPTBot, PerplexityBot, Perplexity-User, ClaudeBot, Claude-SearchBot, Claude-User, Applebot(-Extended), DuckAssistBot, meta-externalagent; Content-Signal збережено.
 - llms-full.txt — повний Markdown ключових сторінок одним файлом (генерує build_ai.py), посилання в llms.txt, заголовки у vercel.json.
 - /krupy: блок «Коротко» (#korotko) — виробник, продукція, ціни на 29.10.2026, мінімум 1 т, фасування, відвантаження, документи, контакти.
-- Потрібно від Сергія: зареєструвати сайт у Bing Webmaster Tools (вхід через Google olitsaragro@gmail.com → «Імпорт із Google Search Console»).
+- Bing Webmaster Tools: Сергій додав сайт 08.12 (імпорт із GSC), sitemap.xml — Success, 45 URL виявлено. Відстежувати також розділ «AI Performance (BETA)» — цитування в Copilot/AI-відповідях Bing.
 - Перевірити через 1–2 тижні: site:olitsar.com у Bing, позиції /krupy у Bing.
