@@ -108,3 +108,12 @@
 - Не чіпав: /krupy title (змінено 01.12), yak-varyty (24.11), tsina-na-kukurudzu-prohnoz (01.12) — чекаємо ефекту. Сторінки «крупа + місто» — досі немає показів за містами.
 - Перевірено: JSON-LD парситься, FAQ HTML = schema, внутрішні посилання існують, sitemap валідний, 390px без горизонтального скролу; llms.txt і md/ перегенеровано.
 - Наступного тижня: чи з'явилась у видачі krupa-dlia-shkil-i-sadkiv; CTR /krupy і krupa-v-mishkakh-optom; огляд цін (УУБ 01–07.12, мінімальні експортні ціни на грудень).
+
+## 2026-12-08 — за запитом Сергія: оптимізація під AI-пошук (ChatGPT, Copilot, Perplexity, Claude, Gemini)
+- Діагностика: у Google /krupy №1 за «пшенична крупа для шкіл і садків оптом», але в **Bing** сайту майже немає (site:olitsar.com — лише головна; за «пшенична крупа оптом від виробника» в топ-10 Bing нас немає: ekor, new-seeds, prom, agro-ukraine…). ChatGPT-пошук і Copilot беруть дані з Bing — це головна причина невидимості в AI.
+- IndexNow: ключ-файл 3c61ee0275c72712428dacaccabf1e49.txt, скрипт seo/indexnow.py; 08.12 надіслано всі 45 URL із sitemap на bing.com/indexnow — відповідь 202 (прийнято).
+- robots.txt: явний дозвіл Googlebot, Google-Extended, bingbot, OAI-SearchBot, ChatGPT-User, GPTBot, PerplexityBot, Perplexity-User, ClaudeBot, Claude-SearchBot, Claude-User, Applebot(-Extended), DuckAssistBot, meta-externalagent; Content-Signal збережено.
+- llms-full.txt — повний Markdown ключових сторінок одним файлом (генерує build_ai.py), посилання в llms.txt, заголовки у vercel.json.
+- /krupy: блок «Коротко» (#korotko) — виробник, продукція, ціни на 29.10.2026, мінімум 1 т, фасування, відвантаження, документи, контакти.
+- Потрібно від Сергія: зареєструвати сайт у Bing Webmaster Tools (вхід через Google olitsaragro@gmail.com → «Імпорт із Google Search Console»).
+- Перевірити через 1–2 тижні: site:olitsar.com у Bing, позиції /krupy у Bing.
