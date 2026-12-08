@@ -117,3 +117,9 @@
 - /krupy: блок «Коротко» (#korotko) — виробник, продукція, ціни на 29.10.2026, мінімум 1 т, фасування, відвантаження, документи, контакти.
 - Bing Webmaster Tools: Сергій додав сайт 08.12 (імпорт із GSC), sitemap.xml — Success, 45 URL виявлено. Відстежувати також розділ «AI Performance (BETA)» — цитування в Copilot/AI-відповідях Bing.
 - Перевірити через 1–2 тижні: site:olitsar.com у Bing, позиції /krupy у Bing.
+
+## 2026-12-08 — безпека сайту (за запитом Сергія)
+- Було: HTTPS + HSTS (2 роки), Cloudflare перед Vercel, службові файли (seo/, README, proxy.js, vercel.json, .git) не віддаються (404), форми з прихованим полем-пасткою для ботів (website), ціни з CRM екрануються.
+- Додано у vercel.json для всіх сторінок: X-Content-Type-Options: nosniff, X-Frame-Options: SAMEORIGIN, Referrer-Policy, Permissions-Policy, CSP (frame-ancestors 'self'; base-uri 'self'; object-src 'none'; form-action 'self'; upgrade-insecure-requests). Скрипти не обмежував — gtag, ціни з CRM, новини працюють (перевірено на живому сайті).
+- Виправлено: новини з RSS на головній вставлялись без екранування (заголовок/посилання могли містити HTML або javascript:) — тепер екрануються, посилання лише http(s).
+- DNS (перевірено 08.12): немає SPF і DMARC — будь-хто може надсилати листи від імені @olitsar.com; немає DNSSEC. Потрібно додати в Cloudflare (робить Сергій).
