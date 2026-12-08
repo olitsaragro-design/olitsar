@@ -1,4 +1,24 @@
+# olitsar.com — відкрито для пошукових систем і AI-асистентів (ChatGPT, Perplexity, Claude, Gemini, Copilot).
 User-agent: *
+Content-Signal: search=yes, ai-input=yes, ai-train=yes
+Allow: /
+
+# Пошукові та AI-боти — явний дозвіл
+User-agent: Googlebot
+User-agent: Google-Extended
+User-agent: bingbot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: GPTBot
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: ClaudeBot
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: Applebot
+User-agent: Applebot-Extended
+User-agent: DuckAssistBot
+User-agent: meta-externalagent
 Content-Signal: search=yes, ai-input=yes, ai-train=yes
 Allow: /
 

@@ -2,6 +2,7 @@
 """Генерує файли для AI-агентів olitsar.com:
   - md/<шлях>.md  — Markdown-версії всіх HTML-сторінок (віддаються middleware.js при Accept: text/markdown)
   - llms.txt      — карта сайту для LLM (https://llmstxt.org/)
+  - llms-full.txt — повний текст ключових сторінок одним файлом
 Запуск з кореня репозиторію:  pip install html2text && python3 seo/build_ai.py
 Перезапускати після кожної зміни сторінок (щотижнева SEO-задача робить це автоматично).
 """
@@ -109,8 +110,17 @@ def main():
     lines += [item(u) for u in ["/statti"] if u in info] + [item(u) for u in grain_articles]
     lines += ["", "## Компанія"]
     lines += [item(u) for u in ["/lendlord-treid", "/finance", "/chesna-zemlya"] if u in info]
-    lines += ["", "## Optional", f"- [Sitemap]({SITE}/sitemap.xml): усі сторінки сайту", f"- [Політика конфіденційності]({SITE}/privacy)", ""]
+    lines += ["", "## Optional", f"- [Повний текст сайту одним файлом]({SITE}/llms-full.txt): Markdown усіх ключових сторінок", f"- [Sitemap]({SITE}/sitemap.xml): усі сторінки сайту", f"- [Політика конфіденційності]({SITE}/privacy)", ""]
     open("llms.txt", "w", encoding="utf-8").write("\n".join(lines))
+
+    # llms-full.txt — повний текст ключових сторінок в одному файлі (для AI-агентів, які читають сайт одним запитом)
+    order = ["/krupy"] + groats_articles + ["/"] + crops + ["/lendlord-treid", "/statti"] + grain_articles
+    full = [lines[0], "", lines[2], "", lines[4], ""]
+    for u in order:
+        if u in info:
+            full.append(open(md_path_for(u), encoding="utf-8").read().strip())
+            full.append("\n\n---\n")
+    open("llms-full.txt", "w", encoding="utf-8").write("\n".join(full))
     print(f"md: {len(info)} сторінок, llms.txt: {len(lines)} рядків")
 
 
