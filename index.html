@@ -1614,18 +1614,20 @@ function buildNewsCard(item){
   const emoji = emojis[Math.floor(Math.random()*emojis.length)];
   const bgs = ['nc-top-1','nc-top-2','nc-top-3'];
   const bg = bgs[newsItems.indexOf(item) % 3];
-  const desc = stripHtml(item.description).substring(0,130) + '...';
-  const title = stripHtml(item.title).substring(0,90);
+  // текст новин приходить зі сторонніх RSS — екрануємо, а посилання пропускаємо лише http(s)
+  const desc = escH(stripHtml(item.description).substring(0,130) + '...');
+  const title = escH(stripHtml(item.title).substring(0,90));
+  const link = /^https?:\/\//i.test(item.link||'') ? escH(item.link) : '#';
   return `<div class="news-card" data-src="${item._src}">
     <div class="nc-top ${bg}">
       <div class="nc-emoji">${emoji}</div>
       <span class="nc-badge" style="background:${item._srcBg};color:${item._srcColor}">${item._srcName}</span>
     </div>
     <div class="nc-body">
-      <div class="nc-date">${fmtNewsDate(item.pubDate)}</div>
+      <div class="nc-date">${escH(fmtNewsDate(item.pubDate))}</div>
       <h3>${title}</h3>
       <p>${desc}</p>
-      <a href="${item.link}" target="_blank" rel="noopener" class="nc-link">Читати далі</a>
+      <a href="${link}" target="_blank" rel="noopener nofollow" class="nc-link">Читати далі</a>
     </div>
   </div>`;
 }
