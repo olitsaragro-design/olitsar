@@ -10,6 +10,7 @@
 
   gtag('config', 'G-HP4WJP7Y33');
 </script>
+<script src="/assets/track.js?v=1" defer></script>
 <meta charset="UTF-8">
 <meta name="google-site-verification" content="aUVKAmB2QmL-qeGVG0Cnf6FSEtPPLFGFE0A8VqyQ2tA">
 
@@ -1316,7 +1317,9 @@ async function sendToFormspree(data){
     headers:{'Content-Type':'application/json','Accept':'application/json'},
     body: JSON.stringify({...data, CRM: crm, 'Версія сайту':'v7'})
   }).then(r=>r.ok).catch(()=>false);
-  return m || crm==='ok';
+  const ok = m || crm==='ok';
+  if(ok){ try{ gtag('event','generate_lead',{form:data['Форма']||'', crop:data['Культура']||'', page:location.pathname}); }catch(_){} }
+  return ok;
 }
 
 /* QUICK FORM */

@@ -123,3 +123,8 @@
 - Додано у vercel.json для всіх сторінок: X-Content-Type-Options: nosniff, X-Frame-Options: SAMEORIGIN, Referrer-Policy, Permissions-Policy, CSP (frame-ancestors 'self'; base-uri 'self'; object-src 'none'; form-action 'self'; upgrade-insecure-requests). Скрипти не обмежував — gtag, ціни з CRM, новини працюють (перевірено на живому сайті).
 - Виправлено: новини з RSS на головній вставлялись без екранування (заголовок/посилання могли містити HTML або javascript:) — тепер екрануються, посилання лише http(s).
 - DNS (перевірено 08.12): немає SPF і DMARC — будь-хто може надсилати листи від імені @olitsar.com; немає DNSSEC. Потрібно додати в Cloudflare (робить Сергій).
+
+## 2026-12-10 — аналітика: облік заявок і контактів (гілка analytics/lead-tracking, чекає «так» Сергія)
+- Знайдено: форми на 8 сторінках (6 культур, /lendlord-treid, /chesna-zemlya) мали onsubmit="return sendLead(...)"; sendLead асинхронна і повертає Promise, тож браузер після натискання ще й відправляв форму звичайним GET — сторінка перезавантажувалась з іменем і телефоном в адресі (?name=…&phone=…), а запити до CRM/Formspree могли обірватись. Виправлено: event.preventDefault() першим.
+- GA4: подія generate_lead при успішній заявці (головна — 3 форми, сторінки культур; на /krupy вже була). Нова assets/track.js на всіх 45 сторінках — click_call / click_telegram / click_viber / click_whatsapp з параметрами place і page (посилання .mbar з власним gtag не дублюються). prices.js → v=9.
+- Після деплою (робить Сергій у GA4): позначити generate_lead, click_call, click_telegram ключовими подіями (Admin → Events → Mark as key event).

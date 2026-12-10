@@ -65,7 +65,8 @@
     } catch (e) { crm = 'не дійшло: ' + String((e && e.message) || e).slice(0, 120); }
     const m = await fetch('https://formspree.io/f/xqeopoaw', { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
       body: JSON.stringify({ ...data, CRM: crm, 'Версія сайту': 'v7' }) }).then(r => r.ok).catch(() => false);
-    if (m || crm === 'ok') { btn.textContent = '✓ Заявку надіслано!'; f.reset(); }
+    if (m || crm === 'ok') { btn.textContent = '✓ Заявку надіслано!'; f.reset();
+      try { gtag('event', 'generate_lead', { form: 'crop_page', crop: f.dataset.crop || '', page: location.pathname }); } catch (_) {} }
     else btn.textContent = 'Помилка — зателефонуйте нам';
     setTimeout(() => { btn.textContent = orig; btn.disabled = false; }, 4000);
     return false;
