@@ -160,6 +160,8 @@
 
 [Асортимент і замовлення крупи →](https://olitsar.com/krupy)
 
+Для оптових покупців: [ціни ринку і як вибрати виробника](https://olitsar.com/statti/pshenychna-krupa-optom) · [крупа в мішках 25 і 50 кг](https://olitsar.com/statti/krupa-v-mishkakh-optom) · [для шкіл і садків](https://olitsar.com/statti/krupa-dlia-shkil-i-sadkiv) · [для HoReCa](https://olitsar.com/statti/krupa-dlia-horeca-optom) · [для тендерів Prozorro](https://olitsar.com/statti/krupa-dlia-tenderiv-prozorro)
+
 Напрямки роботи
 
 ## Як ми працюємо з вами
