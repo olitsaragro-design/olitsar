@@ -11,6 +11,7 @@
   gtag('config', 'G-HP4WJP7Y33');
 </script>
 <script src="/assets/track.js?v=1" defer></script>
+<script src="/assets/prices.js?v=10" defer></script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Документи для продажу зерна 2026: чек-лист для ФГ, ТОВ, ФОП і фізособи | ОЛІТСАР</title>
@@ -32,7 +33,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/site.css?v=6">
+<link rel="stylesheet" href="/assets/site.css?v=7">
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "@id": "https://olitsar.com/statti/dokumenty-dlia-prodazhu-zerna#article", "headline": "Документи для продажу зерна: повний список для ФГ, ТОВ, ФОП і фізособи", "description": "Які документи потрібні, щоб продати зерно і отримати оплату без затримок: пакет для акредитації у трейдера та документи на кожну партію. Окремо для ФГ і ТОВ, ФОП та власника паїв — готовий чек-лист 2026.", "inLanguage": "uk", "datePublished": "2026-10-24", "dateModified": "2026-11-09", "mainEntityOfPage": "https://olitsar.com/statti/dokumenty-dlia-prodazhu-zerna", "image": "https://olitsar.com/og-image.png", "author": {"@id": "https://olitsar.com/#org"}, "publisher": {"@id": "https://olitsar.com/#org"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Головна", "item": "https://olitsar.com/"}, {"@type": "ListItem", "position": 2, "name": "Статті", "item": "https://olitsar.com/statti"}, {"@type": "ListItem", "position": 3, "name": "Документи для продажу зерна: повний список для ФГ, ТОВ, ФОП і фізособи", "item": "https://olitsar.com/statti/dokumenty-dlia-prodazhu-zerna"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Які документи потрібні фермеру для продажу зерна?", "acceptedAnswer": {"@type": "Answer", "text": "Для акредитації — виписка з ЄДР, документ про призначення керівника, паспорт і РНОКПП підписанта, витяг платника ПДВ (для Ф1), документи на землю та реквізити. На кожну партію — договір або специфікація, ТТН, акт приймання, аналіз якості, видаткова накладна і, для Ф1, податкова накладна."}}, {"@type": "Question", "name": "Чи обов'язкова електронна ТТН у 2026 році?", "acceptedAnswer": {"@type": "Answer", "text": "Станом на жовтень 2026 року е-ТТН добровільна, паперова ТТН законна. Законопроєкт про обов'язкову е-ТТН готується, тому варто стежити за змінами."}}, {"@type": "Question", "name": "Які документи потрібні фізособі для продажу зерна?", "acceptedAnswer": {"@type": "Answer", "text": "Паспорт, РНОКПП, IBAN і довідка сільської, селищної або міської ради про наявність земельної ділянки. Без довідки дохід оподатковується."}}]}]}</script>
 </head>
 <body class="has-mbar">
@@ -66,6 +67,7 @@
 <li><a href="#ttn">ТТН: паперова чи електронна</a></li>
 <li><a href="#chek-lyst">Чек-лист перед відвантаженням</a></li>
 </ol></div>
+<p class="note" style="margin:1rem 0 1.4rem"><strong>Продаєте зерно?</strong> Назвемо ціну під вашу партію — з ПДВ і без ПДВ, з вивезенням з господарства. <a href="#tsina-partii">Залишити заявку ↓</a> або <a href="tel:+380997457326">+38 (099) 745-73-26</a></p>
 
 <h2 id="akredytatsiia">Документи для акредитації (один раз)</h2>
 <p>Перед першою угодою покупець перевіряє продавця — так само, як ми радимо вам <a href="/statti/yak-pereviryty-pokuptsia-zerna">перевіряти покупця</a>. Зазвичай просять:</p>
@@ -138,6 +140,18 @@
       <a class="btn btn-gold" href="tel:+380997457326">+38 (099) 745-73-26</a>
       <a class="btn btn-line" href="/#prices">Ціни сьогодні</a>
     </div>
+    <form class="form" id="tsina-partii" data-src="Стаття" data-crop="Зерно" onsubmit="event.preventDefault();sendLead(this.querySelector('button'));return false;">
+      <h3>Дізнайтеся ціну на вашу партію</h3>
+      <input type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
+      <div class="lead2">
+        <div><label for="a-name">Ім'я *</label><input id="a-name" name="name" autocomplete="name" required></div>
+        <div><label for="a-phone">Телефон *</label><input id="a-phone" name="phone" type="tel" autocomplete="tel" placeholder="+38 (0__) ___-__-__" required></div>
+        <div><label for="a-crop">Культура</label><select id="a-crop" name="crop"><option value="" selected disabled>Оберіть культуру</option><option>Пшениця</option><option>Кукурудза</option><option>Насіння соняшнику</option><option>Соя</option><option>Ячмінь</option><option>Насіння ріпаку</option></select></div>
+        <div><label for="a-vol">Обсяг, тонн</label><input id="a-vol" name="volume" inputmode="numeric"></div>
+      </div>
+      <button class="btn btn-gold" type="submit">Дізнатися ціну →</button>
+      <small>Передзвонимо протягом 1 робочого дня і назвемо ціну з ПДВ і без ПДВ. Надсилаючи заявку, ви погоджуєтесь з <a href="/privacy">політикою конфіденційності</a>.</small>
+    </form>
   </div>
 
   <h2>Читайте також</h2>

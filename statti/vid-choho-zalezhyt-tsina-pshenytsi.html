@@ -11,6 +11,7 @@
   gtag('config', 'G-HP4WJP7Y33');
 </script>
 <script src="/assets/track.js?v=1" defer></script>
+<script src="/assets/prices.js?v=10" defer></script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Від чого залежить ціна закупівлі пшениці | ОЛІТСАР АГРО ГРУП</title>
@@ -31,7 +32,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/site.css?v=6">
+<link rel="stylesheet" href="/assets/site.css?v=7">
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "@id": "https://olitsar.com/statti/vid-choho-zalezhyt-tsina-pshenytsi#article", "headline": "Від чого залежить ціна закупівлі пшениці", "description": "Як формується закупівельна ціна пшениці: клас і якість, базис поставки, логістика, світові біржі, ПДВ. Як розрахувати ціну на своєму господарстві.", "inLanguage": "uk", "datePublished": "2026-10-06", "dateModified": "2026-10-06", "mainEntityOfPage": "https://olitsar.com/statti/vid-choho-zalezhyt-tsina-pshenytsi", "image": "https://olitsar.com/og-image.png", "author": {"@id": "https://olitsar.com/#org"}, "publisher": {"@id": "https://olitsar.com/#org"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Головна", "item": "https://olitsar.com/"}, {"@type": "ListItem", "position": 2, "name": "Статті", "item": "https://olitsar.com/statti"}, {"@type": "ListItem", "position": 3, "name": "Від чого залежить ціна закупівлі пшениці", "item": "https://olitsar.com/statti/vid-choho-zalezhyt-tsina-pshenytsi"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Від чого залежить ціна пшениці?", "acceptedAnswer": {"@type": "Answer", "text": "Від класу і показників якості, базису поставки, вартості логістики, світових котирувань (CBOT, Euronext, FOB Чорне море), курсу гривні, формату Ф1/Ф3, обсягу і сезону."}}, {"@type": "Question", "name": "Як розрахувати ціну пшениці на своєму господарстві?", "acceptedAnswer": {"@type": "Answer", "text": "Від ціни на базисі (наприклад, у порту) відніміть вартість доставки зерна до цього базису."}}]}]}</script>
 </head>
 <body class="has-mbar">
@@ -58,6 +59,7 @@
 <article class="article article-wrap">
 
 <p class="lead">Двоє фермерів з однієї області можуть отримати за пшеницю ціни, що різняться на сотні гривень за тонну. Причина не лише в «щедрості» покупця — ціна складається з кількох чітких факторів. Розуміючи їх, легше торгуватися і вибирати момент продажу.</p>
+<p class="note" style="margin:1rem 0 1.4rem"><strong>Продаєте пшеницю?</strong> Назвемо ціну під вашу партію — з ПДВ і без ПДВ, з вивезенням з господарства. <a href="#tsina-partii">Залишити заявку ↓</a> або <a href="tel:+380997457326">+38 (099) 745-73-26</a></p>
 
 <h2>1. Клас і показники якості</h2>
 <p>Клас пшениці визначається за ДСТУ 3768:2019. Від класу залежить, на який ринок піде зерно — продовольчий чи фуражний, — а отже, і ціна.</p>
@@ -113,6 +115,18 @@
       <a class="btn btn-gold" href="tel:+380997457326">+38 (099) 745-73-26</a>
       <a class="btn btn-line" href="/#prices">Ціни сьогодні</a>
     </div>
+    <form class="form" id="tsina-partii" data-src="Стаття" data-crop="Пшениця" onsubmit="event.preventDefault();sendLead(this.querySelector('button'));return false;">
+      <h3>Дізнайтеся ціну на вашу партію</h3>
+      <input type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
+      <div class="lead2">
+        <div><label for="a-name">Ім'я *</label><input id="a-name" name="name" autocomplete="name" required></div>
+        <div><label for="a-phone">Телефон *</label><input id="a-phone" name="phone" type="tel" autocomplete="tel" placeholder="+38 (0__) ___-__-__" required></div>
+        <div><label for="a-crop">Культура</label><select id="a-crop" name="crop"><option value="" disabled>Оберіть культуру</option><option selected>Пшениця</option><option>Кукурудза</option><option>Насіння соняшнику</option><option>Соя</option><option>Ячмінь</option><option>Насіння ріпаку</option></select></div>
+        <div><label for="a-vol">Обсяг, тонн</label><input id="a-vol" name="volume" inputmode="numeric"></div>
+      </div>
+      <button class="btn btn-gold" type="submit">Дізнатися ціну →</button>
+      <small>Передзвонимо протягом 1 робочого дня і назвемо ціну з ПДВ і без ПДВ. Надсилаючи заявку, ви погоджуєтесь з <a href="/privacy">політикою конфіденційності</a>.</small>
+    </form>
   </div>
 
   <h2>Читайте також</h2>

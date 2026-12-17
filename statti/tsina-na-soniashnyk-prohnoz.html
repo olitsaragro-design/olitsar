@@ -11,6 +11,7 @@
   gtag('config', 'G-HP4WJP7Y33');
 </script>
 <script src="/assets/track.js?v=1" defer></script>
+<script src="/assets/prices.js?v=10" defer></script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Ціна на соняшник: прогноз на листопад — лютий 2026/27 | ОЛІТСАР</title>
@@ -32,7 +33,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/site.css?v=6">
+<link rel="stylesheet" href="/assets/site.css?v=7">
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "@id": "https://olitsar.com/statti/tsina-na-soniashnyk-prohnoz#article", "headline": "Ціна на соняшник: куди піде до кінця року і взимку — прогноз", "description": "Чому соняшник подешевшав з 32 700 до 15 000 грн/т, що кажуть аналітики про ціну в листопаді, грудні й взимку, три сценарії і коли фермеру продавати. Огляд на листопад 2026.", "inLanguage": "uk", "datePublished": "2026-11-07", "dateModified": "2026-11-07", "mainEntityOfPage": "https://olitsar.com/statti/tsina-na-soniashnyk-prohnoz", "image": "https://olitsar.com/og-image.png", "author": {"@id": "https://olitsar.com/#org"}, "publisher": {"@id": "https://olitsar.com/#org"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Головна", "item": "https://olitsar.com/"}, {"@type": "ListItem", "position": 2, "name": "Статті", "item": "https://olitsar.com/statti"}, {"@type": "ListItem", "position": 3, "name": "Ціна на соняшник: куди піде до кінця року і взимку — прогноз", "item": "https://olitsar.com/statti/tsina-na-soniashnyk-prohnoz"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Чому подешевшав соняшник у 2026 році?", "acceptedAnswer": {"@type": "Answer", "text": "Ціна була перегріта (до 32 700 грн/т у червні), а після ударів по портах заводи не можуть повноцінно вивозити олію і шрот. Переробка впала до мінімуму за 15–16 років, а урожай великий, тому покупці знизили ціни."}}, {"@type": "Question", "name": "Яка ціна на соняшник у листопаді 2026?", "acceptedAnswer": {"@type": "Answer", "text": "Наприкінці жовтня заводи в більшості регіонів пропонували 14 500–15 000 грн/т, на заході — 15 800–16 200 грн/т. На початку листопада експортна ціна DAP зросла з $445 до $495/т."}}, {"@type": "Question", "name": "Чи подорожчає соняшник до кінця року?", "acceptedAnswer": {"@type": "Answer", "text": "Аналітики ПУСК (ВАР) прогнозують 16 000–16 500 грн/т у другій половині листопада і 17 500–18 000 грн/т у грудні. Олексій Тартаківський очікує зростання на $50–70/т з кінця листопада. Головний ризик — нові удари по портах і заводах."}}, {"@type": "Question", "name": "Продавати соняшник зараз чи тримати?", "acceptedAnswer": {"@type": "Answer", "text": "Якщо соняшник сухий (7–8%), чистий і є контроль температури зберігання, має сенс продавати частинами з частиною обсягу на грудень — лютий. Якщо зберігати ніде, втрати від псування можуть перевищити можливий ріст ціни."}}]}]}</script>
 </head>
 <body class="has-mbar">
@@ -68,6 +69,7 @@
 <li><a href="#shcho-robyty">Коли і як продавати</a></li>
 <li><a href="#dzherela">Джерела</a></li>
 </ol></div>
+<p class="note" style="margin:1rem 0 1.4rem"><strong>Продаєте соняшник?</strong> Назвемо ціну під вашу партію — з ПДВ і без ПДВ, з вивезенням з господарства. <a href="#tsina-partii">Залишити заявку ↓</a> або <a href="tel:+380997457326">+38 (099) 745-73-26</a></p>
 
 <h2 id="dynamika">Як змінювалася ціна</h2>
 
@@ -163,6 +165,18 @@
       <a class="btn btn-gold" href="tel:+380997457326">+38 (099) 745-73-26</a>
       <a class="btn btn-line" href="/soniashnyk">Ціна соняшнику сьогодні</a>
     </div>
+    <form class="form" id="tsina-partii" data-src="Стаття" data-crop="Насіння соняшнику" onsubmit="event.preventDefault();sendLead(this.querySelector('button'));return false;">
+      <h3>Дізнайтеся ціну на вашу партію</h3>
+      <input type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
+      <div class="lead2">
+        <div><label for="a-name">Ім'я *</label><input id="a-name" name="name" autocomplete="name" required></div>
+        <div><label for="a-phone">Телефон *</label><input id="a-phone" name="phone" type="tel" autocomplete="tel" placeholder="+38 (0__) ___-__-__" required></div>
+        <div><label for="a-crop">Культура</label><select id="a-crop" name="crop"><option value="" disabled>Оберіть культуру</option><option>Пшениця</option><option>Кукурудза</option><option selected>Насіння соняшнику</option><option>Соя</option><option>Ячмінь</option><option>Насіння ріпаку</option></select></div>
+        <div><label for="a-vol">Обсяг, тонн</label><input id="a-vol" name="volume" inputmode="numeric"></div>
+      </div>
+      <button class="btn btn-gold" type="submit">Дізнатися ціну →</button>
+      <small>Передзвонимо протягом 1 робочого дня і назвемо ціну з ПДВ і без ПДВ. Надсилаючи заявку, ви погоджуєтесь з <a href="/privacy">політикою конфіденційності</a>.</small>
+    </form>
   </div>
 
   <h2>Читайте також</h2>
