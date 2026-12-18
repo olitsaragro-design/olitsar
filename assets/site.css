@@ -213,3 +213,10 @@ footer.ft a:hover{color:var(--gold)}
 .mbar .mb-tg{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.25)}
 body.has-mbar{padding-bottom:64px}
 }
+
+.wtbl{overflow-x:auto;margin:1rem 0}
+.wtbl table{width:100%;min-width:560px;border-collapse:collapse;font-size:.93rem;background:#fff;border:1px solid var(--line)}
+.wtbl th{background:var(--green);color:#fff;text-align:left;padding:.6rem .8rem;font-weight:600}
+.wtbl td{padding:.6rem .8rem;border-bottom:1px solid var(--line);vertical-align:top}
+.wtbl tr:nth-child(even) td{background:var(--gray)}
+.block .src{font-size:.8rem;color:var(--text3)}
